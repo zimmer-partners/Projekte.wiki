@@ -1,4 +1,6 @@
-[Work in Progress]
+### Work in Progress
+
+- [ ] [StartSSL Free] als Alternative zu Comodo abklären.
 
 #### Core Concepts ###
 

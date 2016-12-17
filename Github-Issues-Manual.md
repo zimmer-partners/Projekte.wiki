@@ -1,7 +1,3 @@
-### Work in Progress
-
-- [ ] [StartSSL Free] als Alternative zu Comodo abklären.
-
 #### Core Concepts ###
 
 ##### Functional Approach
